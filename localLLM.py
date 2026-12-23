@@ -9,7 +9,7 @@ def call_llm_ollama(prompt):
         model="tinyllama",
         prompt=prompt
     )
-    
+    # provide the output response
     return response["response"]
 
 user_input = input("Enter your prompt: ")
